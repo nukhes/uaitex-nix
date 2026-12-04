@@ -1,6 +1,6 @@
 # uaitex-nix
 
-Flake para o [UaiTex](https://uaitex.uaifisica.com.br/), editor LaTeX gratuito com visualização de PDF lado a lado e compilação offline, criado por Filipe H. C. Menezes (Uai Física).
+Flake para o [UaiTex](https://uaitex.uaifisica.com.br/), editor LaTeX gratuito com visualização de PDF lado a lado e compilação offline, criado por Filipe H. C. Menezes (Uai Física), a versão disponilizada é baixada direto do site oficial, nosso trabalho é só ajustar pra ficar redondo no Nix.
 
 ## Uso avulso
 
